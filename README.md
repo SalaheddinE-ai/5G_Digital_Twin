@@ -132,7 +132,7 @@ Five layers, each with a single responsibility:
 
 **Dashboard architecture** — one stream, one store, one metrics module, many views:
 
-<p align="center"><img src="docs/diagrams/dashboard-architecture.png" alt="Dashboard architecture" width="85%"/></p>
+<p align="center"><img src="docs/screenshots/dashboard-architecture.png" alt="Dashboard architecture" width="85%"/></p>
 
 ---
 
