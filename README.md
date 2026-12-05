@@ -428,17 +428,25 @@ Released under the **MIT License**. Keep the original copyright notice in `LICEN
 
 ## Author
 
-<div align="center">
+ <div align="center">
 
 ### Salaheddine ES-AISSI ELISMAILI
-**AI/ML Engineer**
+**AI/ML Engineer | Generative AI · Machine Learning · Intelligent Systems**
 
-Machine learning for networks · Explainable AI · Reinforcement learning · Data visualization
+Machine Learning for Networks · Explainable AI · Reinforcement Learning · Digital Twins · AI-powered Applications
 
-<a href="https://www.linkedin.com/in/<your-linkedin>"><img src="https://img.shields.io/badge/LinkedIn-Salaheddine%20ES--AISSI%20ELISMAILI-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/SalaheddinE-ai"><img src="https://img.shields.io/badge/GitHub-SalaheddinE-ai-181717?style=flat-square&logo=github"/></a>
-<a href="mailto:<your-email>"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/salaheddine-es-aissi-elismaili/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/SalaheddinE-ai">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="mailto:YOUR_EMAIL">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-<sub>If this project is useful to you, consider giving it a star.</sub>
+<br/>
+
+<sub>If you find this project useful, consider giving it a ⭐</sub>
 
 </div>
