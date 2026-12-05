@@ -436,7 +436,7 @@ Released under the **MIT License**. Keep the original copyright notice in `LICEN
 Machine learning for networks · Explainable AI · Reinforcement learning · Data visualization
 
 <a href="https://www.linkedin.com/in/<your-linkedin>"><img src="https://img.shields.io/badge/LinkedIn-Salaheddine%20ES--AISSI%20ELISMAILI-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/SalaheddinE-ai"><img src="https://img.shields.io/badge/GitHub-<your--username>-181717?style=flat-square&logo=github"/></a>
+<a href="https://github.com/SalaheddinE-ai"><img src="https://img.shields.io/badge/GitHub-SalaheddinE-ai-181717?style=flat-square&logo=github"/></a>
 <a href="mailto:<your-email>"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
 
 <sub>If this project is useful to you, consider giving it a star.</sub>
